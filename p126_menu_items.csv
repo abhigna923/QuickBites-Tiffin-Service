@@ -1,0 +1,25 @@
+item_id,item_name,category,price_inr
+MNU0001,Veg Thali Regular,Lunch,120
+MNU0002,Chicken Thali Regular,Lunch,170
+MNU0003,Poha Regular,Breakfast,60
+MNU0004,Upma Regular,Breakfast,55
+MNU0005,Paneer Meal Regular,Lunch,160
+MNU0006,Egg Curry Meal Regular,Dinner,150
+MNU0007,Dal Khichdi Regular,Dinner,110
+MNU0008,Misal Pav Regular,Breakfast,90
+MNU0009,Idli Box Regular,Breakfast,70
+MNU0010,Chapati Sabzi Regular,Dinner,100
+MNU0011,Curd Rice Regular,Lunch,80
+MNU0012,Fish Meal Regular,Dinner,190
+MNU0013,Veg Thali Large,Lunch,160
+MNU0014,Chicken Thali Large,Lunch,210
+MNU0015,Poha Large,Breakfast,100
+MNU0016,Upma Large,Breakfast,95
+MNU0017,Paneer Meal Large,Lunch,200
+MNU0018,Egg Curry Meal Large,Dinner,190
+MNU0019,Dal Khichdi Large,Dinner,150
+MNU0020,Misal Pav Large,Breakfast,130
+MNU0021,Idli Box Large,Breakfast,110
+MNU0022,Chapati Sabzi Large,Dinner,140
+MNU0023,Curd Rice Large,Lunch,120
+MNU0024,Fish Meal Large,Dinner,230

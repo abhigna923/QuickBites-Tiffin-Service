@@ -1,0 +1,12 @@
+Dataset,Column,Lower Bound,Upper Bound,Outlier Count
+Sales Transactions,Units,-1.0,7.0,0
+Sales Transactions,Unit_Price,-1719.75,7186.25,0
+Sales Transactions,Discount_Pct,-15.0,25.0,0
+Sales Transactions,Return_Flag,0.0,0.0,97
+Product Catalogue,MRP,-2432.75,6829.25,0
+Product Catalogue,COGS,-798.125,2492.875,0
+Product Catalogue,Stock_Units,-182.875,740.125,0
+Product Catalogue,Avg_Monthly_Sales,-94.5,289.5,0
+Customer Profiles,Total_Orders,-8.0,32.0,0
+Customer Profiles,Total_Revenue,-25529.5,75746.5,0
+Customer Profiles,Churned,0.0,0.0,6

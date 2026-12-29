@@ -1,0 +1,47 @@
+
+QUICKBITES - WEEK 2 ANALYSIS
+============================
+
+DATA OVERVIEW
+- Historical weekly observations: 104
+- Historical period: 2024-07-07 to 2026-06-28
+- Average weekly orders: 9.62
+
+DEMAND FORECAST
+- Forecast measure: Weekly order count
+- Forecast method: Seasonal naive (52-week lag)
+- Validation: Final 12 weeks, grouped into three four-week periods
+- Weekly MAPE: 25.17%
+- Four-week aggregate MAPE: 16.80%
+- Acceptance target: Below 20%
+- Aggregate acceptance status: MET
+
+FOUR-WEEK FORECAST
+Week Ending  Forecast Orders
+ 2026-07-05               12
+ 2026-07-12               14
+ 2026-07-19                6
+ 2026-07-26               12
+
+VALIDATION RESULTS
+Four-Week Period  Actual Orders  Forecast Orders
+        Period 1           35.0             40.0
+        Period 2           35.0             42.0
+        Period 3           31.0             36.0
+
+CUSTOMER LTV SEGMENTATION
+- Based on historical Total_Revenue.
+- Three tiers: Low Value, Medium Value and High Value.
+- Revenue-based LTV proxy, not profit-based lifetime value.
+
+    LTV_Tier  Customer_Count  Average_Revenue  Total_Revenue  Average_Orders
+   Low Value              67      8625.880597         577934       11.000000
+Medium Value              66     24230.939394        1599242       11.924242
+  High Value              67     42021.567164        2815445       11.686567
+
+LIMITATIONS
+- Sales data spans July 2024 to June 2026.
+- Weekly MAPE is above 20%; four-week aggregate MAPE is below 20%.
+- Forecast accuracy is evaluated on three four-week periods.
+- Customer revenue is historical revenue, not predicted future value.
+- Dataset has no explicit cancellation reason column.

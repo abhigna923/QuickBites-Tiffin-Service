@@ -1,0 +1,2 @@
+Selected_Model,Holdout_Weeks,Weekly_Holdout_MAPE_Percent,MAE_Orders,RMSE_Orders,WAPE_Percent,Required_MAPE_Percent,Acceptance_Target_Met,Selection_Method
+Seasonal naive (lag 52),12,25.1747557997558,1.9166666666666667,2.958039891549808,22.772277227722775,<20,False,Pre-holdout rolling-origin validation

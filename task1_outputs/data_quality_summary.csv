@@ -1,0 +1,4 @@
+Dataset,Rows_before_cleaning,Rows_after_cleaning,Rows_removed,Missing_values_after_cleaning
+Sales,1000,1000,0,0
+Products,50,50,0,0
+Customers,200,200,0,0

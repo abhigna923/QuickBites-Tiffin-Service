@@ -1,0 +1,191 @@
+Model,Family,Tune_MAPE,Selection_MAPE,Notes
+Seasonal naive (lag 52),seasonal_naive_52,49.646164021164026,29.09227924852925,Same week last year. Prior submission baseline.
+Seasonal naive (lag 26),seasonal_naive_26,47.42805034471701,47.23819583194583,Same week half a year earlier.
+Seasonal naive (lag 13),seasonal_naive_13,66.11498583720807,47.6479221010471,Same week one quarter earlier.
+Naive last week,naive,56.5649217038106,36.57566391941392,Repeats the latest observed week.
+Moving average (4 weeks),moving_average,46.03251429640318,30.939604377104374,Flat forecast at the recent mean.
+Moving average (8 weeks),moving_average,55.972117838437285,32.30207943098568,Flat forecast at the recent mean.
+Moving average (12 weeks),moving_average,61.78543871252205,32.89456444404361,Flat forecast at the recent mean.
+Simple exponential smoothing,ses,53.66164342077364,40.790722489164345,Optimised SES. Flat multi-step forecast.
+Holt linear trend,holt,54.3830280460146,36.04997237166189,"Additive trend, no seasonality."
+Holt damped trend,holt_damped,51.952512862446284,38.60142968994374,Damped additive trend.
+Theta (period 52),theta,55.7118121438405,35.22835693385996,Theta method with annual period.
+"SARIMA(1,0,1)",sarima,51.95641279466431,35.02498854569754,Low-order SARIMA. No seasonal ARIMA term: only two annual cycles exist.
+"SARIMA(0,1,1)",sarima,54.18624222613764,40.60340305642123,Low-order SARIMA. No seasonal ARIMA term: only two annual cycles exist.
+Fourier regression (K=1),fourier,44.892848799262,30.038475581759453,Annual Fourier terms plus a linear trend.
+Fourier regression (K=2),fourier,39.29248481766303,28.31335876121942,Annual Fourier terms plus a linear trend.
+Fourier regression (K=3),fourier,46.506171498466166,27.28875050757946,Annual Fourier terms plus a linear trend.
+"Level-adjusted seasonal naive, additive (w=4)",seasonal_additive,58.19953002244669,34.66545390373515,Last year's week shifted by the change in recent level.
+"Level-adjusted seasonal naive, multiplicative (w=4)",seasonal_multiplicative,54.53165609558035,27.74955569161883,Last year's week scaled by the change in recent level.
+Shrink seasonal naive to 4-week median (w=0.00),shrink_to_median,48.411980252258026,31.06741348928849,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.10),shrink_to_median,46.95861892736893,28.743183032245533,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.20),shrink_to_median,45.60813826091605,26.51154516779517,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.30),shrink_to_median,44.55186955534177,24.58083322927073,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.40),shrink_to_median,43.9533529741863,23.714936105561105,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.50),shrink_to_median,43.65906919726364,22.91848342629593,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.60),shrink_to_median,43.62272192827749,22.42113788988789,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.70),shrink_to_median,44.458548781465446,23.051107168294667,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.80),shrink_to_median,45.73497207524986,24.69647886835387,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=0.90),shrink_to_median,47.65088550852439,26.894379058441558,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 4-week median (w=1.00),shrink_to_median,49.646164021164026,29.09227924852925,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+"Level-adjusted seasonal naive, additive (w=8)",seasonal_additive,54.45066571802684,36.99008782016595,Last year's week shifted by the change in recent level.
+"Level-adjusted seasonal naive, multiplicative (w=8)",seasonal_multiplicative,53.88412480804612,29.588149293321106,Last year's week scaled by the change in recent level.
+Shrink seasonal naive to 8-week median (w=0.00),shrink_to_median,56.87805635722302,32.60226318820069,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.10),shrink_to_median,54.7226881914382,29.96705768190143,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.20),shrink_to_median,52.85538586927477,27.56333365708366,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.30),shrink_to_median,51.02175358078135,25.68333648411773,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.40),shrink_to_median,49.30115640532306,24.715211004273502,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.50),shrink_to_median,47.83548948479503,23.83265100061975,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.60),shrink_to_median,46.853228047672495,23.106340996966,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.70),shrink_to_median,46.689148428731755,23.53925718378843,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.80),shrink_to_median,47.02723331195554,24.939765963203463,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=0.90),shrink_to_median,48.252042581903694,27.016022605866354,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 8-week median (w=1.00),shrink_to_median,49.646164021164026,29.09227924852925,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+"Level-adjusted seasonal naive, additive (w=12)",seasonal_additive,53.773006186200625,32.162973504119336,Last year's week shifted by the change in recent level.
+"Level-adjusted seasonal naive, multiplicative (w=12)",seasonal_multiplicative,53.892318923335075,27.440314666132913,Last year's week scaled by the change in recent level.
+Shrink seasonal naive to 12-week median (w=0.00),shrink_to_median,61.089733311955534,33.82733152264402,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.10),shrink_to_median,58.6647126022126,31.20850807178932,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.20),shrink_to_median,56.408042060819845,28.821166102416107,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.30),shrink_to_median,54.151371519427066,27.108013947857696,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.40),shrink_to_median,51.94520602853935,25.86650531181781,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.50),shrink_to_median,49.830430629041736,24.81514217842343,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.60),shrink_to_median,48.35779087167977,24.077023092648098,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.70),shrink_to_median,47.83200056116722,24.13152140105265,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.80),shrink_to_median,47.607797552242,25.235419383856886,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=0.90),shrink_to_median,48.518515178237394,27.143015982859733,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Shrink seasonal naive to 12-week median (w=1.00),shrink_to_median,49.646164021164026,29.09227924852925,Shrinks last year's week toward the recent median. Weights are fixed before the holdout.
+Category Croston-SBA (alpha=0.1),intermittent,51.62516724700724,35.860119254892666,"SBA on each product category, then summed. Aggregate weeks are never zero, so Croston is not appropriate on the total series."
+Category Croston-SBA (alpha=0.2),intermittent,46.32882144960675,33.07371891412697,"SBA on each product category, then summed. Aggregate weeks are never zero, so Croston is not appropriate on the total series."
+Category Croston-SBA (alpha=0.3),intermittent,40.212519713700495,32.25688723585786,"SBA on each product category, then summed. Aggregate weeks are never zero, so Croston is not appropriate on the total series."
+"Blend sn52=0.00, sn26=0.00, ma8=1.00",blend,55.972117838437285,32.30207943098568,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.00, ma12=1.00",blend,61.78543871252205,32.89456444404361,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.10, ma8=0.90",blend,54.20184608986692,30.929743650446778,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.10, ma12=0.90",blend,59.63866091470258,32.535028773310025,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.20, ma8=0.80",blend,52.5578369675592,30.830556018056022,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.20, ma12=0.80",blend,57.53397065897067,32.78120297911964,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.30, ma8=0.70",blend,51.093892379482654,31.205543732887485,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.30, ma12=0.70",blend,55.57841059403558,33.424512601595936,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.40, ma8=0.60",blend,49.73600839746673,32.029750197718954,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.40, ma12=0.60",blend,53.63519620811288,34.25185000185,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.50, ma8=0.50",blend,48.47973576706215,33.42010456268268,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.50, ma12=0.50",blend,51.706011002885994,35.42197289593123,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.60, ma8=0.40",blend,47.44352085671531,35.22654689060939,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.60, ma12=0.40",blend,49.924332611832604,36.98451201576202,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.70, ma8=0.30",blend,46.926185215247706,37.259407042610164,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.70, ma12=0.30",blend,48.57816007295173,38.768129729067226,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.80, ma8=0.20",blend,46.97101888594945,39.98671163905539,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.80, ma12=0.20",blend,48.13306176847844,41.02435546706381,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.90, ma8=0.10",blend,47.167127207925816,43.24396415216728,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=0.90, ma12=0.10",blend,47.75354988375822,43.8092270383937,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=1.00, ma8=0.00",blend,47.42805034471701,47.23819583194583,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.00, sn26=1.00, ma12=0.00",blend,47.42805034471701,47.23819583194583,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.00, ma8=0.90",blend,53.86104722823474,29.775017300407924,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.00, ma12=0.90",blend,59.421318843193845,30.457993395493396,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.10, ma8=0.80",blend,52.30682486238042,28.681906056906058,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.10, ma12=0.80",blend,57.31662858746193,30.401071536488207,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.20, ma8=0.70",blend,50.78627253019614,28.79973231340419,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.20, ma12=0.70",blend,55.268475929934255,30.97204319600153,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.30, ma8=0.60",blend,49.42607373336539,29.585961347680097,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.30, ma12=0.60",blend,53.32526154401154,31.83236670736671,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.40, ma8=0.50",blend,48.22271115587088,31.01996650629463,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.40, ma12=0.50",blend,51.41150843755011,32.9675193633527,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.50, ma8=0.40",blend,47.25263381166159,32.78474216755467,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.50, ma12=0.40",blend,49.67612634279301,34.54270729270729,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.60, ma8=0.30",blend,46.8113563712522,34.806751625111,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.60, ma12=0.30",blend,48.50632064694564,36.2091375060125,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.70, ma8=0.20",blend,46.89917945994335,37.28449024933399,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.70, ma12=0.20",blend,48.06122234247233,38.3221340773424,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.80, ma8=0.10",blend,47.035102596734546,40.07689901244589,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.80, ma12=0.10",blend,47.61612403799904,40.59572092645009,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.90, ma8=0.00",blend,47.31917388167388,43.86930777555778,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.10, sn26=0.90, ma12=0.00",blend,47.31917388167388,43.86930777555778,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.00, ma8=0.80",blend,52.08948279087169,27.415779243904247,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.00, ma12=0.80",blend,57.099286515953196,28.617004908671575,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.10, ma8=0.70",blend,50.5689304586874,26.969731079106076,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.10, ma12=0.70",blend,55.01564003126502,28.836896321271322,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.20, ma8=0.60",blend,49.14259409571909,27.633553946053947,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.20, ma12=0.60",blend,53.015326879910205,29.579550079550085,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.30, ma8=0.50",blend,47.9656865446796,28.654984699906578,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.30, ma12=0.50",blend,51.128028799903795,30.56217297363131,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.40, ma8=0.40",blend,47.0749742798354,30.342937444499945,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.40, ma12=0.40",blend,49.44555675805677,32.100902569652575,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.50, ma8=0.30",blend,46.713061918791084,32.364946902056275,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.50, ma12=0.30",blend,48.43448122093955,33.76733278295779,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.60, ma8=0.20",blend,46.827340033937254,34.59094941516816,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.60, ma12=0.20",blend,47.98938291646625,35.619912687621024,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.70, ma8=0.10",blend,46.963263170728446,37.38509428939116,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.70, ma12=0.10",blend,47.544284611992936,37.8934995367287,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.80, ma8=0.00",blend,47.247334455667804,40.83375305250306,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.20, sn26=0.80, ma12=0.00",blend,47.247334455667804,40.83375305250306,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.00, ma8=0.70",blend,50.351588387178666,25.849726951289448,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.00, ma12=0.70",blend,54.79829795975628,27.276353999010247,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.10, ma8=0.60",blend,48.90078112473945,26.061540889665892,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.10, ma12=0.60",blend,52.71465147506814,27.626212618400118,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.20, ma8=0.50",blend,47.721889446715835,26.861617476851855,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.20, ma12=0.50",blend,50.84454916225749,28.389899500576583,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.30, ma8=0.40",blend,46.92376977446421,28.005299388111887,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.30, ma12=0.40",blend,49.21498717332051,29.676458957708956,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.40, ma8=0.30",blend,46.627994979557485,29.92314217900156,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.40, ma12=0.30",blend,48.36264179493347,31.325528059903064,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.50, ma8=0.20",blend,46.75550060793116,32.118762747668995,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.50, ma12=0.20",blend,47.917543490460154,33.053686668270004,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.60, ma8=0.10",blend,46.891423744722346,34.87037289966977,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.60, ma12=0.10",blend,47.47244518598685,35.264194813673974,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.70, ma8=0.00",blend,47.24956910373576,38.46486499611498,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.30, sn26=0.70, ma12=0.00",blend,47.24956910373576,38.46486499611498,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.00, ma8=0.60",blend,48.72973534952702,24.89410372613498,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.00, ma12=0.60",blend,52.4973094035594,26.15464599058349,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.10, ma8=0.50",blend,47.49131986197959,25.344942962130457,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.10, ma12=0.50",blend,50.56106952461119,26.68420588863297,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.20, ma8=0.40",blend,46.77256526909306,26.26661966505717,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.20, ma12=0.40",blend,49.01087261503929,27.62527923465424,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.30, ma8=0.30",blend,46.55615555355139,27.696181205946832,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.30, ma12=0.30",blend,48.29080236892737,28.96184833684834,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.40, ma8=0.20",blend,46.68366118192508,29.697791357947615,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.40, ma12=0.20",blend,47.845704064454075,30.611881945215284,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.50, ma8=0.10",blend,46.838102837234786,32.44419317661506,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.50, ma12=0.10",blend,47.40060575998076,32.78419564617481,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.60, ma8=0.00",blend,47.25180375180375,36.09597693972694,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.40, sn26=0.60, ma12=0.00",blend,47.25180375180375,36.09597693972694,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.00, ma8=0.50",blend,47.34176879576186,24.111936602170978,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.00, ma12=0.50",blend,50.331602232643895,25.304033110022694,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.10, ma8=0.40",blend,46.6478157901769,24.872061965811966,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.10, ma12=0.40",blend,48.81557639890974,26.120974511599513,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.20, ma8=0.30",blend,46.48431612754529,26.170020084082587,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.20, ma12=0.30",blend,48.21896294292128,27.190616530460282,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.30, ma8=0.20",blend,46.611821755918974,27.817370563464316,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.30, ma12=0.20",blend,47.773864638447975,28.429625833271672,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.40, ma8=0.10",blend,46.82181896678425,30.24922625117938,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.40, ma12=0.10",blend,47.362716951258626,30.519763608305283,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.50, ma8=0.00",blend,47.254038399871746,33.72708888333888,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.50, sn26=0.50, ma12=0.00",blend,47.254038399871746,33.72708888333888,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.00, ma8=0.40",blend,46.55084408903853,23.541864385614385,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.00, ma12=0.40",blend,48.65290804874138,24.720836455211455,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.10, ma8=0.30",blend,46.425704214766704,24.864376075313576,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.10, ma12=0.30",blend,48.14712351691518,25.7979189502627,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.20, ma8=0.20",blend,46.573051112981666,26.734010780885782,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.20, ma12=0.20",blend,47.702025212441875,27.107364761010594,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.30, ma8=0.10",blend,46.90672557252418,28.991294295981795,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.30, ma12=0.10",blend,47.3892020402437,29.112247079694995,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.40, ma8=0.00",blend,47.732463524130196,31.53677225552226,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.60, sn26=0.40, ma12=0.00",blend,47.732463524130196,31.53677225552226,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.00, ma8=0.30",blend,46.443150503046326,23.76036897130647,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.00, ma12=0.30",blend,48.09512536075035,24.565935655779406,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.10, ma8=0.20",blend,46.633486819250706,25.762444153069154,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.10, ma12=0.20",blend,47.67868666827,26.056433053828886,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.20, ma8=0.10",blend,47.239648051279985,28.103061001498503,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.20, ma12=0.10",blend,47.64937319624819,28.224013785211703,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.30, ma8=0.00",blend,48.21088864838865,30.47492784992785,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.70, sn26=0.30, ma12=0.00",blend,48.21088864838865,30.47492784992785,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.00, ma8=0.20",blend,46.883075964673196,25.103377525252526,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.00, ma12=0.20",blend,47.76998657206992,25.429951896097734,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.10, ma8=0.10",blend,47.704845662310944,27.280933476245977,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.10, ma12=0.10",blend,48.12779832050666,27.437276217224138,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.20, ma8=-0.00",blend,48.68931377264712,29.58669455544456,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.80, sn26=0.20, ma12=-0.00",blend,48.68931377264712,29.58669455544456,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.90, sn26=0.00, ma8=0.10",blend,48.183270786569395,27.097828386890882,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.90, sn26=0.00, ma12=0.10",blend,48.606223444765114,27.254171127869043,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.90, sn26=0.10, ma8=-0.00",blend,49.16773889690556,29.27538433788434,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=0.90, sn26=0.10, ma12=-0.00",blend,49.16773889690556,29.27538433788434,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=1.00, sn26=0.00, ma8=0.00",blend,49.646164021164026,29.09227924852925,Fixed-weight blend of seasonal lags and a recent mean.
+"Blend sn52=1.00, sn26=0.00, ma12=0.00",blend,49.646164021164026,29.09227924852925,Fixed-weight blend of seasonal lags and a recent mean.

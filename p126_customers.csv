@@ -1,0 +1,901 @@
+customer_id,area,signup_date,plan
+CUS0001,Viman Nagar,2026-10-28,daily_tiffin
+CUS0002,Kothrud,2026-07-13,daily_tiffin
+CUS0003,Hadapsar,2026-10-05,weekly
+CUS0004,Baner,2026-09-06,on_demand
+CUS0005,Hadapsar,2026-07-15,weekly
+CUS0006,Hinjewadi,2026-09-09,weekly
+CUS0007,Viman Nagar,2026-09-27,daily_tiffin
+CUS0008,Hinjewadi,2026-06-21,daily_tiffin
+CUS0009,Hinjewadi,2026-07-02,weekly
+CUS0010,Viman Nagar,2026-05-05,daily_tiffin
+CUS0011,Baner,2026-06-14,daily_tiffin
+CUS0012,Hinjewadi,2026-07-05,daily_tiffin
+CUS0013,Kothrud,2026-08-20,weekly
+CUS0014,Kothrud,2026-07-03,daily_tiffin
+CUS0015,Hinjewadi,2026-10-14,daily_tiffin
+CUS0016,Kothrud,2026-07-25,on_demand
+CUS0017,Kothrud,2026-10-11,daily_tiffin
+CUS0018,Baner,2026-08-18,on_demand
+CUS0019,Viman Nagar,2026-09-11,weekly
+CUS0020,Viman Nagar,2026-07-14,daily_tiffin
+CUS0021,Hadapsar,2026-05-29,on_demand
+CUS0022,Viman Nagar,2026-09-02,daily_tiffin
+CUS0023,Hadapsar,2026-09-09,on_demand
+CUS0024,Viman Nagar,2026-09-12,daily_tiffin
+CUS0025,Kothrud,2026-05-17,on_demand
+CUS0026,Hadapsar,2026-08-26,daily_tiffin
+CUS0027,Kothrud,2026-07-04,weekly
+CUS0028,Hinjewadi,2026-07-21,daily_tiffin
+CUS0029,Baner,2026-07-26,on_demand
+CUS0030,Kothrud,2026-08-05,weekly
+CUS0031,Kothrud,2026-08-08,on_demand
+CUS0032,Kothrud,2026-10-24,on_demand
+CUS0033,Baner,2026-06-22,weekly
+CUS0034,Hadapsar,2026-09-03,daily_tiffin
+CUS0035,Hadapsar,2026-08-21,daily_tiffin
+CUS0036,Hinjewadi,2026-10-23,on_demand
+CUS0037,Hinjewadi,2026-08-22,daily_tiffin
+CUS0038,Hadapsar,2026-05-10,on_demand
+CUS0039,Kothrud,2026-10-27,on_demand
+CUS0040,Viman Nagar,2026-05-30,daily_tiffin
+CUS0041,Hadapsar,2026-06-19,on_demand
+CUS0042,Hinjewadi,2026-08-01,weekly
+CUS0043,Hinjewadi,2026-05-26,daily_tiffin
+CUS0044,Hadapsar,2026-05-30,weekly
+CUS0045,Kothrud,2026-08-18,daily_tiffin
+CUS0046,Kothrud,2026-06-23,on_demand
+CUS0047,Baner,2026-08-02,daily_tiffin
+CUS0048,Hinjewadi,2026-09-09,daily_tiffin
+CUS0049,Kothrud,2026-05-08,on_demand
+CUS0050,Kothrud,2026-09-10,weekly
+CUS0051,Hadapsar,2026-10-07,daily_tiffin
+CUS0052,Baner,2026-07-16,on_demand
+CUS0053,Hadapsar,2026-08-06,on_demand
+CUS0054,Kothrud,2026-09-08,weekly
+CUS0055,Hadapsar,2026-07-26,daily_tiffin
+CUS0056,Hadapsar,2026-10-18,daily_tiffin
+CUS0057,Hinjewadi,2026-06-06,daily_tiffin
+CUS0058,Baner,2026-07-15,daily_tiffin
+CUS0059,Baner,2026-10-02,weekly
+CUS0060,Hadapsar,2026-09-14,daily_tiffin
+CUS0061,Hinjewadi,2026-09-13,weekly
+CUS0062,Baner,2026-10-29,on_demand
+CUS0063,Hadapsar,2026-06-01,on_demand
+CUS0064,Baner,2026-10-05,daily_tiffin
+CUS0065,Hinjewadi,2026-06-18,daily_tiffin
+CUS0066,Baner,2026-05-11,on_demand
+CUS0067,Baner,2026-09-24,weekly
+CUS0068,Viman Nagar,2026-08-01,weekly
+CUS0069,Viman Nagar,2026-05-07,on_demand
+CUS0070,Viman Nagar,2026-06-26,on_demand
+CUS0071,Viman Nagar,2026-07-20,on_demand
+CUS0072,Viman Nagar,2026-09-21,weekly
+CUS0073,Kothrud,2026-10-21,daily_tiffin
+CUS0074,Kothrud,2026-05-16,daily_tiffin
+CUS0075,Hinjewadi,2026-06-01,daily_tiffin
+CUS0076,Baner,2026-08-22,daily_tiffin
+CUS0077,Hinjewadi,2026-08-07,on_demand
+CUS0078,Hadapsar,2026-08-28,on_demand
+CUS0079,Viman Nagar,2026-05-01,weekly
+CUS0080,Hinjewadi,2026-06-14,daily_tiffin
+CUS0081,Hadapsar,2026-09-10,weekly
+CUS0082,Kothrud,2026-10-24,weekly
+CUS0083,Hinjewadi,2026-07-30,daily_tiffin
+CUS0084,Hinjewadi,2026-08-24,weekly
+CUS0085,Baner,2026-09-11,daily_tiffin
+CUS0086,Baner,2026-09-08,daily_tiffin
+CUS0087,Hinjewadi,2026-07-05,daily_tiffin
+CUS0088,Hinjewadi,2026-07-02,daily_tiffin
+CUS0089,Hadapsar,2026-10-26,weekly
+CUS0090,Viman Nagar,2026-09-08,on_demand
+CUS0091,Viman Nagar,2026-07-21,weekly
+CUS0092,Baner,2026-10-19,daily_tiffin
+CUS0093,Kothrud,2026-05-26,weekly
+CUS0094,Kothrud,2026-07-27,on_demand
+CUS0095,Kothrud,2026-06-25,on_demand
+CUS0096,Viman Nagar,2026-06-27,daily_tiffin
+CUS0097,Baner,2026-06-16,weekly
+CUS0098,Kothrud,2026-05-30,on_demand
+CUS0099,Hinjewadi,2026-05-13,weekly
+CUS0100,Baner,2026-05-17,on_demand
+CUS0101,Viman Nagar,2026-08-02,weekly
+CUS0102,Hadapsar,2026-07-28,daily_tiffin
+CUS0103,Hinjewadi,2026-08-10,on_demand
+CUS0104,Viman Nagar,2026-10-29,daily_tiffin
+CUS0105,Baner,2026-06-10,on_demand
+CUS0106,Hinjewadi,2026-06-11,daily_tiffin
+CUS0107,Baner,2026-08-15,on_demand
+CUS0108,Hadapsar,2026-09-15,daily_tiffin
+CUS0109,Hadapsar,2026-09-22,daily_tiffin
+CUS0110,Hinjewadi,2026-06-28,weekly
+CUS0111,Hinjewadi,2026-05-12,on_demand
+CUS0112,Hinjewadi,2026-05-20,weekly
+CUS0113,Hinjewadi,2026-10-15,weekly
+CUS0114,Viman Nagar,2026-05-22,on_demand
+CUS0115,Baner,2026-05-01,weekly
+CUS0116,Kothrud,2026-06-06,on_demand
+CUS0117,Kothrud,2026-05-26,weekly
+CUS0118,Kothrud,2026-10-09,weekly
+CUS0119,Baner,2026-10-31,weekly
+CUS0120,Kothrud,2026-07-20,on_demand
+CUS0121,Hinjewadi,2026-07-16,daily_tiffin
+CUS0122,Hadapsar,2026-10-02,on_demand
+CUS0123,Baner,2026-10-08,daily_tiffin
+CUS0124,Viman Nagar,2026-06-30,weekly
+CUS0125,Baner,2026-06-18,on_demand
+CUS0126,Hinjewadi,2026-09-16,weekly
+CUS0127,Hinjewadi,2026-10-16,on_demand
+CUS0128,Viman Nagar,2026-07-24,weekly
+CUS0129,Viman Nagar,2026-05-15,daily_tiffin
+CUS0130,Kothrud,2026-05-24,on_demand
+CUS0131,Hadapsar,2026-07-18,daily_tiffin
+CUS0132,Viman Nagar,2026-06-26,on_demand
+CUS0133,Hadapsar,2026-06-12,daily_tiffin
+CUS0134,Baner,2026-09-30,daily_tiffin
+CUS0135,Baner,2026-08-14,on_demand
+CUS0136,Hadapsar,2026-09-20,daily_tiffin
+CUS0137,Kothrud,2026-09-19,on_demand
+CUS0138,Kothrud,2026-08-26,daily_tiffin
+CUS0139,Viman Nagar,2026-07-15,weekly
+CUS0140,Hadapsar,2026-09-12,weekly
+CUS0141,Viman Nagar,2026-05-12,weekly
+CUS0142,Kothrud,2026-10-01,daily_tiffin
+CUS0143,Viman Nagar,2026-06-23,weekly
+CUS0144,Baner,2026-08-04,on_demand
+CUS0145,Viman Nagar,2026-08-26,weekly
+CUS0146,Hinjewadi,2026-08-29,weekly
+CUS0147,Kothrud,2026-05-18,daily_tiffin
+CUS0148,Hadapsar,2026-07-08,daily_tiffin
+CUS0149,Hadapsar,2026-10-21,weekly
+CUS0150,Viman Nagar,2026-09-15,daily_tiffin
+CUS0151,Viman Nagar,2026-10-08,daily_tiffin
+CUS0152,Kothrud,2026-07-14,on_demand
+CUS0153,Viman Nagar,2026-10-14,daily_tiffin
+CUS0154,Kothrud,2026-10-21,on_demand
+CUS0155,Hadapsar,2026-07-14,daily_tiffin
+CUS0156,Hadapsar,2026-08-06,daily_tiffin
+CUS0157,Hadapsar,2026-07-22,weekly
+CUS0158,Hinjewadi,2026-08-02,daily_tiffin
+CUS0159,Viman Nagar,2026-09-23,weekly
+CUS0160,Viman Nagar,2026-08-04,on_demand
+CUS0161,Hadapsar,2026-06-16,daily_tiffin
+CUS0162,Hadapsar,2026-08-03,on_demand
+CUS0163,Kothrud,2026-06-03,weekly
+CUS0164,Hinjewadi,2026-08-02,weekly
+CUS0165,Hinjewadi,2026-09-23,weekly
+CUS0166,Hadapsar,2026-09-18,daily_tiffin
+CUS0167,Baner,2026-10-27,weekly
+CUS0168,Baner,2026-09-22,daily_tiffin
+CUS0169,Baner,2026-08-11,on_demand
+CUS0170,Kothrud,2026-05-16,weekly
+CUS0171,Baner,2026-06-04,daily_tiffin
+CUS0172,Hadapsar,2026-09-16,weekly
+CUS0173,Hadapsar,2026-09-04,weekly
+CUS0174,Viman Nagar,2026-10-05,on_demand
+CUS0175,Hinjewadi,2026-09-19,on_demand
+CUS0176,Kothrud,2026-06-10,on_demand
+CUS0177,Kothrud,2026-08-27,daily_tiffin
+CUS0178,Viman Nagar,2026-06-23,daily_tiffin
+CUS0179,Baner,2026-05-31,on_demand
+CUS0180,Kothrud,2026-05-29,on_demand
+CUS0181,Baner,2026-05-20,weekly
+CUS0182,Hadapsar,2026-05-27,weekly
+CUS0183,Viman Nagar,2026-06-19,on_demand
+CUS0184,Hadapsar,2026-09-01,daily_tiffin
+CUS0185,Kothrud,2026-09-05,weekly
+CUS0186,Baner,2026-05-24,on_demand
+CUS0187,Hadapsar,2026-08-14,on_demand
+CUS0188,Hadapsar,2026-10-05,daily_tiffin
+CUS0189,Baner,2026-08-29,daily_tiffin
+CUS0190,Hadapsar,2026-06-22,daily_tiffin
+CUS0191,Hadapsar,2026-07-24,weekly
+CUS0192,Baner,2026-06-18,daily_tiffin
+CUS0193,Kothrud,2026-05-23,weekly
+CUS0194,Viman Nagar,2026-10-28,on_demand
+CUS0195,Baner,2026-09-20,daily_tiffin
+CUS0196,Viman Nagar,2026-08-12,daily_tiffin
+CUS0197,Viman Nagar,2026-08-03,on_demand
+CUS0198,Hinjewadi,2026-08-18,on_demand
+CUS0199,Baner,2026-06-02,on_demand
+CUS0200,Hadapsar,2026-08-06,daily_tiffin
+CUS0201,Viman Nagar,2026-07-05,weekly
+CUS0202,Viman Nagar,2026-08-22,daily_tiffin
+CUS0203,Baner,2026-08-31,on_demand
+CUS0204,Viman Nagar,2026-08-16,weekly
+CUS0205,Hinjewadi,2026-10-21,weekly
+CUS0206,Baner,2026-09-30,on_demand
+CUS0207,Hinjewadi,2026-05-23,weekly
+CUS0208,Baner,2026-06-30,weekly
+CUS0209,Hinjewadi,2026-06-11,daily_tiffin
+CUS0210,Baner,2026-10-24,daily_tiffin
+CUS0211,Kothrud,2026-06-27,on_demand
+CUS0212,Viman Nagar,2026-09-04,on_demand
+CUS0213,Kothrud,2026-09-24,on_demand
+CUS0214,Viman Nagar,2026-06-02,daily_tiffin
+CUS0215,Hinjewadi,2026-07-21,weekly
+CUS0216,Baner,2026-08-08,on_demand
+CUS0217,Hadapsar,2026-07-21,on_demand
+CUS0218,Hadapsar,2026-05-31,daily_tiffin
+CUS0219,Kothrud,2026-10-16,daily_tiffin
+CUS0220,Hinjewadi,2026-10-22,weekly
+CUS0221,Viman Nagar,2026-09-12,daily_tiffin
+CUS0222,Hadapsar,2026-09-10,on_demand
+CUS0223,Hinjewadi,2026-10-13,weekly
+CUS0224,Viman Nagar,2026-06-19,weekly
+CUS0225,Hadapsar,2026-05-23,on_demand
+CUS0226,Viman Nagar,2026-06-07,daily_tiffin
+CUS0227,Viman Nagar,2026-10-29,weekly
+CUS0228,Baner,2026-09-13,daily_tiffin
+CUS0229,Hinjewadi,2026-10-04,on_demand
+CUS0230,Hinjewadi,2026-05-22,weekly
+CUS0231,Kothrud,2026-07-29,daily_tiffin
+CUS0232,Hadapsar,2026-07-05,weekly
+CUS0233,Viman Nagar,2026-05-19,daily_tiffin
+CUS0234,Baner,2026-07-21,weekly
+CUS0235,Viman Nagar,2026-10-03,daily_tiffin
+CUS0236,Hinjewadi,2026-09-23,on_demand
+CUS0237,Kothrud,2026-10-19,daily_tiffin
+CUS0238,Baner,2026-10-17,daily_tiffin
+CUS0239,Hadapsar,2026-07-08,daily_tiffin
+CUS0240,Hadapsar,2026-10-17,daily_tiffin
+CUS0241,Viman Nagar,2026-05-03,weekly
+CUS0242,Hinjewadi,2026-10-27,weekly
+CUS0243,Hadapsar,2026-06-03,weekly
+CUS0244,Baner,2026-10-24,daily_tiffin
+CUS0245,Viman Nagar,2026-05-23,on_demand
+CUS0246,Viman Nagar,2026-08-11,weekly
+CUS0247,Hinjewadi,2026-06-24,daily_tiffin
+CUS0248,Hinjewadi,2026-09-30,daily_tiffin
+CUS0249,Hadapsar,2026-08-20,daily_tiffin
+CUS0250,Hinjewadi,2026-09-02,daily_tiffin
+CUS0251,Kothrud,2026-10-20,daily_tiffin
+CUS0252,Kothrud,2026-08-14,daily_tiffin
+CUS0253,Hinjewadi,2026-05-26,weekly
+CUS0254,Baner,2026-08-07,on_demand
+CUS0255,Hadapsar,2026-09-02,daily_tiffin
+CUS0256,Hinjewadi,2026-10-04,daily_tiffin
+CUS0257,Baner,2026-05-07,daily_tiffin
+CUS0258,Kothrud,2026-06-02,daily_tiffin
+CUS0259,Hadapsar,2026-07-30,daily_tiffin
+CUS0260,Hadapsar,2026-06-04,on_demand
+CUS0261,Hinjewadi,2026-09-22,on_demand
+CUS0262,Viman Nagar,2026-06-18,weekly
+CUS0263,Hadapsar,2026-10-22,on_demand
+CUS0264,Viman Nagar,2026-07-16,weekly
+CUS0265,Kothrud,2026-10-28,weekly
+CUS0266,Kothrud,2026-08-31,daily_tiffin
+CUS0267,Hadapsar,2026-10-02,daily_tiffin
+CUS0268,Viman Nagar,2026-08-09,weekly
+CUS0269,Kothrud,2026-06-16,weekly
+CUS0270,Kothrud,2026-06-05,daily_tiffin
+CUS0271,Hadapsar,2026-05-01,on_demand
+CUS0272,Kothrud,2026-09-27,weekly
+CUS0273,Viman Nagar,2026-06-14,weekly
+CUS0274,Hinjewadi,2026-06-26,weekly
+CUS0275,Viman Nagar,2026-05-20,on_demand
+CUS0276,Kothrud,2026-07-21,weekly
+CUS0277,Hinjewadi,2026-10-30,daily_tiffin
+CUS0278,Hadapsar,2026-09-20,daily_tiffin
+CUS0279,Viman Nagar,2026-08-21,daily_tiffin
+CUS0280,Hadapsar,2026-09-12,on_demand
+CUS0281,Hinjewadi,2026-07-14,daily_tiffin
+CUS0282,Viman Nagar,2026-06-20,weekly
+CUS0283,Hadapsar,2026-08-28,weekly
+CUS0284,Hadapsar,2026-06-08,daily_tiffin
+CUS0285,Baner,2026-06-13,weekly
+CUS0286,Hinjewadi,2026-06-17,on_demand
+CUS0287,Hadapsar,2026-09-18,daily_tiffin
+CUS0288,Hinjewadi,2026-08-16,daily_tiffin
+CUS0289,Hinjewadi,2026-07-13,daily_tiffin
+CUS0290,Viman Nagar,2026-09-03,daily_tiffin
+CUS0291,Hinjewadi,2026-10-15,daily_tiffin
+CUS0292,Baner,2026-06-27,daily_tiffin
+CUS0293,Kothrud,2026-07-02,daily_tiffin
+CUS0294,Hadapsar,2026-08-27,weekly
+CUS0295,Baner,2026-05-25,weekly
+CUS0296,Hadapsar,2026-06-22,on_demand
+CUS0297,Kothrud,2026-06-08,on_demand
+CUS0298,Baner,2026-09-04,on_demand
+CUS0299,Hinjewadi,2026-05-11,weekly
+CUS0300,Baner,2026-09-08,weekly
+CUS0301,Hadapsar,2026-05-24,daily_tiffin
+CUS0302,Viman Nagar,2026-09-10,daily_tiffin
+CUS0303,Baner,2026-06-03,daily_tiffin
+CUS0304,Viman Nagar,2026-09-09,daily_tiffin
+CUS0305,Kothrud,2026-05-04,daily_tiffin
+CUS0306,Viman Nagar,2026-10-09,daily_tiffin
+CUS0307,Hinjewadi,2026-10-28,daily_tiffin
+CUS0308,Kothrud,2026-06-27,daily_tiffin
+CUS0309,Baner,2026-08-11,on_demand
+CUS0310,Baner,2026-09-18,daily_tiffin
+CUS0311,Hadapsar,2026-08-16,weekly
+CUS0312,Hinjewadi,2026-06-03,daily_tiffin
+CUS0313,Hadapsar,2026-06-20,daily_tiffin
+CUS0314,Kothrud,2026-06-28,weekly
+CUS0315,Viman Nagar,2026-09-04,on_demand
+CUS0316,Baner,2026-05-04,weekly
+CUS0317,Viman Nagar,2026-06-03,daily_tiffin
+CUS0318,Viman Nagar,2026-08-05,daily_tiffin
+CUS0319,Kothrud,2026-07-13,daily_tiffin
+CUS0320,Kothrud,2026-08-18,daily_tiffin
+CUS0321,Viman Nagar,2026-09-30,daily_tiffin
+CUS0322,Viman Nagar,2026-10-29,on_demand
+CUS0323,Baner,2026-07-21,daily_tiffin
+CUS0324,Kothrud,2026-05-03,weekly
+CUS0325,Hinjewadi,2026-09-03,weekly
+CUS0326,Kothrud,2026-07-18,daily_tiffin
+CUS0327,Kothrud,2026-09-03,daily_tiffin
+CUS0328,Baner,2026-10-05,weekly
+CUS0329,Baner,2026-09-14,weekly
+CUS0330,Baner,2026-05-12,on_demand
+CUS0331,Hadapsar,2026-09-13,weekly
+CUS0332,Hinjewadi,2026-05-30,daily_tiffin
+CUS0333,Viman Nagar,2026-10-01,weekly
+CUS0334,Viman Nagar,2026-07-05,weekly
+CUS0335,Hadapsar,2026-09-10,daily_tiffin
+CUS0336,Baner,2026-07-05,weekly
+CUS0337,Hinjewadi,2026-08-04,on_demand
+CUS0338,Viman Nagar,2026-08-10,on_demand
+CUS0339,Hinjewadi,2026-09-08,daily_tiffin
+CUS0340,Viman Nagar,2026-08-25,weekly
+CUS0341,Viman Nagar,2026-06-16,daily_tiffin
+CUS0342,Baner,2026-06-17,weekly
+CUS0343,Hadapsar,2026-07-02,on_demand
+CUS0344,Viman Nagar,2026-07-19,daily_tiffin
+CUS0345,Kothrud,2026-06-17,daily_tiffin
+CUS0346,Hinjewadi,2026-10-05,weekly
+CUS0347,Hadapsar,2026-08-27,weekly
+CUS0348,Hinjewadi,2026-05-03,weekly
+CUS0349,Hinjewadi,2026-08-20,weekly
+CUS0350,Kothrud,2026-08-25,on_demand
+CUS0351,Baner,2026-05-08,daily_tiffin
+CUS0352,Viman Nagar,2026-05-07,on_demand
+CUS0353,Baner,2026-09-30,weekly
+CUS0354,Hinjewadi,2026-10-19,on_demand
+CUS0355,Hinjewadi,2026-07-24,daily_tiffin
+CUS0356,Baner,2026-10-12,daily_tiffin
+CUS0357,Kothrud,2026-07-03,daily_tiffin
+CUS0358,Hinjewadi,2026-08-11,daily_tiffin
+CUS0359,Viman Nagar,2026-07-28,weekly
+CUS0360,Baner,2026-07-06,daily_tiffin
+CUS0361,Viman Nagar,2026-06-17,daily_tiffin
+CUS0362,Baner,2026-06-09,on_demand
+CUS0363,Kothrud,2026-09-07,on_demand
+CUS0364,Hadapsar,2026-09-30,on_demand
+CUS0365,Kothrud,2026-08-09,weekly
+CUS0366,Hadapsar,2026-09-29,daily_tiffin
+CUS0367,Baner,2026-09-29,weekly
+CUS0368,Viman Nagar,2026-10-27,on_demand
+CUS0369,Hinjewadi,2026-07-07,daily_tiffin
+CUS0370,Kothrud,2026-06-21,weekly
+CUS0371,Kothrud,2026-10-05,weekly
+CUS0372,Viman Nagar,2026-09-02,on_demand
+CUS0373,Hinjewadi,2026-06-15,daily_tiffin
+CUS0374,Hinjewadi,2026-08-12,weekly
+CUS0375,Kothrud,2026-09-24,weekly
+CUS0376,Baner,2026-06-04,on_demand
+CUS0377,Hadapsar,2026-09-24,weekly
+CUS0378,Baner,2026-05-21,on_demand
+CUS0379,Kothrud,2026-07-01,daily_tiffin
+CUS0380,Hinjewadi,2026-08-15,on_demand
+CUS0381,Kothrud,2026-09-22,daily_tiffin
+CUS0382,Viman Nagar,2026-05-14,daily_tiffin
+CUS0383,Viman Nagar,2026-10-29,on_demand
+CUS0384,Hadapsar,2026-05-18,on_demand
+CUS0385,Baner,2026-09-01,on_demand
+CUS0386,Kothrud,2026-09-10,on_demand
+CUS0387,Hinjewadi,2026-08-18,on_demand
+CUS0388,Hinjewadi,2026-09-20,weekly
+CUS0389,Viman Nagar,2026-07-31,on_demand
+CUS0390,Viman Nagar,2026-09-08,weekly
+CUS0391,Hinjewadi,2026-06-25,weekly
+CUS0392,Hinjewadi,2026-07-30,on_demand
+CUS0393,Viman Nagar,2026-10-22,on_demand
+CUS0394,Hinjewadi,2026-07-07,on_demand
+CUS0395,Baner,2026-10-24,weekly
+CUS0396,Viman Nagar,2026-07-04,daily_tiffin
+CUS0397,Kothrud,2026-07-26,on_demand
+CUS0398,Kothrud,2026-09-05,weekly
+CUS0399,Baner,2026-06-05,daily_tiffin
+CUS0400,Kothrud,2026-07-24,daily_tiffin
+CUS0401,Baner,2026-08-30,daily_tiffin
+CUS0402,Hinjewadi,2026-05-05,on_demand
+CUS0403,Hadapsar,2026-07-25,on_demand
+CUS0404,Hinjewadi,2026-06-09,daily_tiffin
+CUS0405,Viman Nagar,2026-07-10,on_demand
+CUS0406,Baner,2026-09-15,weekly
+CUS0407,Viman Nagar,2026-05-10,daily_tiffin
+CUS0408,Kothrud,2026-10-26,on_demand
+CUS0409,Baner,2026-10-20,on_demand
+CUS0410,Baner,2026-06-15,weekly
+CUS0411,Kothrud,2026-10-12,on_demand
+CUS0412,Hadapsar,2026-07-04,daily_tiffin
+CUS0413,Viman Nagar,2026-08-10,weekly
+CUS0414,Viman Nagar,2026-05-12,weekly
+CUS0415,Kothrud,2026-06-08,weekly
+CUS0416,Baner,2026-06-14,on_demand
+CUS0417,Kothrud,2026-10-05,daily_tiffin
+CUS0418,Hadapsar,2026-09-01,weekly
+CUS0419,Hinjewadi,2026-07-30,daily_tiffin
+CUS0420,Kothrud,2026-07-03,on_demand
+CUS0421,Baner,2026-06-26,weekly
+CUS0422,Hadapsar,2026-08-19,on_demand
+CUS0423,Kothrud,2026-08-11,weekly
+CUS0424,Hadapsar,2026-10-20,on_demand
+CUS0425,Hinjewadi,2026-07-27,on_demand
+CUS0426,Kothrud,2026-08-12,daily_tiffin
+CUS0427,Hinjewadi,2026-06-20,daily_tiffin
+CUS0428,Hinjewadi,2026-10-15,weekly
+CUS0429,Viman Nagar,2026-10-05,daily_tiffin
+CUS0430,Baner,2026-08-31,on_demand
+CUS0431,Hadapsar,2026-09-23,on_demand
+CUS0432,Kothrud,2026-09-07,weekly
+CUS0433,Hinjewadi,2026-10-31,weekly
+CUS0434,Hinjewadi,2026-05-27,on_demand
+CUS0435,Baner,2026-10-15,on_demand
+CUS0436,Hadapsar,2026-07-31,on_demand
+CUS0437,Kothrud,2026-07-17,on_demand
+CUS0438,Baner,2026-10-24,daily_tiffin
+CUS0439,Viman Nagar,2026-09-14,weekly
+CUS0440,Kothrud,2026-10-02,weekly
+CUS0441,Baner,2026-10-09,weekly
+CUS0442,Hadapsar,2026-09-18,weekly
+CUS0443,Baner,2026-09-21,weekly
+CUS0444,Baner,2026-09-03,daily_tiffin
+CUS0445,Kothrud,2026-07-19,daily_tiffin
+CUS0446,Viman Nagar,2026-08-27,daily_tiffin
+CUS0447,Hinjewadi,2026-07-12,weekly
+CUS0448,Viman Nagar,2026-08-04,daily_tiffin
+CUS0449,Hinjewadi,2026-06-24,daily_tiffin
+CUS0450,Viman Nagar,2026-10-01,weekly
+CUS0451,Baner,2026-08-09,on_demand
+CUS0452,Hinjewadi,2026-10-25,on_demand
+CUS0453,Hinjewadi,2026-09-12,weekly
+CUS0454,Baner,2026-05-27,weekly
+CUS0455,Hinjewadi,2026-10-09,weekly
+CUS0456,Kothrud,2026-09-03,daily_tiffin
+CUS0457,Hadapsar,2026-09-10,on_demand
+CUS0458,Baner,2026-10-26,daily_tiffin
+CUS0459,Hadapsar,2026-10-29,daily_tiffin
+CUS0460,Baner,2026-06-03,weekly
+CUS0461,Hinjewadi,2026-08-01,daily_tiffin
+CUS0462,Viman Nagar,2026-07-23,on_demand
+CUS0463,Hadapsar,2026-10-22,daily_tiffin
+CUS0464,Hadapsar,2026-07-04,on_demand
+CUS0465,Hinjewadi,2026-08-19,weekly
+CUS0466,Hinjewadi,2026-10-06,on_demand
+CUS0467,Kothrud,2026-07-26,daily_tiffin
+CUS0468,Viman Nagar,2026-07-15,on_demand
+CUS0469,Baner,2026-09-27,on_demand
+CUS0470,Baner,2026-06-15,daily_tiffin
+CUS0471,Viman Nagar,2026-09-10,on_demand
+CUS0472,Kothrud,2026-10-12,on_demand
+CUS0473,Kothrud,2026-10-14,daily_tiffin
+CUS0474,Baner,2026-09-13,on_demand
+CUS0475,Hinjewadi,2026-06-01,weekly
+CUS0476,Kothrud,2026-06-13,weekly
+CUS0477,Baner,2026-06-27,weekly
+CUS0478,Hinjewadi,2026-06-29,weekly
+CUS0479,Viman Nagar,2026-06-16,on_demand
+CUS0480,Kothrud,2026-07-28,on_demand
+CUS0481,Hadapsar,2026-09-03,weekly
+CUS0482,Hadapsar,2026-07-25,daily_tiffin
+CUS0483,Hinjewadi,2026-10-28,daily_tiffin
+CUS0484,Hinjewadi,2026-05-04,daily_tiffin
+CUS0485,Hinjewadi,2026-08-19,on_demand
+CUS0486,Baner,2026-07-02,weekly
+CUS0487,Viman Nagar,2026-05-11,weekly
+CUS0488,Hinjewadi,2026-05-14,weekly
+CUS0489,Baner,2026-06-19,on_demand
+CUS0490,Viman Nagar,2026-05-15,on_demand
+CUS0491,Viman Nagar,2026-10-23,daily_tiffin
+CUS0492,Hadapsar,2026-10-24,on_demand
+CUS0493,Kothrud,2026-10-04,on_demand
+CUS0494,Hinjewadi,2026-05-04,daily_tiffin
+CUS0495,Viman Nagar,2026-08-10,daily_tiffin
+CUS0496,Kothrud,2026-07-06,daily_tiffin
+CUS0497,Baner,2026-07-05,daily_tiffin
+CUS0498,Hinjewadi,2026-05-12,on_demand
+CUS0499,Hinjewadi,2026-09-02,daily_tiffin
+CUS0500,Hadapsar,2026-09-22,on_demand
+CUS0501,Hadapsar,2026-10-13,daily_tiffin
+CUS0502,Viman Nagar,2026-09-15,weekly
+CUS0503,Kothrud,2026-06-20,on_demand
+CUS0504,Baner,2026-05-28,daily_tiffin
+CUS0505,Kothrud,2026-08-16,weekly
+CUS0506,Baner,2026-06-07,daily_tiffin
+CUS0507,Hadapsar,2026-07-17,daily_tiffin
+CUS0508,Baner,2026-06-15,weekly
+CUS0509,Kothrud,2026-05-12,weekly
+CUS0510,Viman Nagar,2026-06-05,weekly
+CUS0511,Viman Nagar,2026-08-01,on_demand
+CUS0512,Hinjewadi,2026-06-04,on_demand
+CUS0513,Kothrud,2026-10-15,daily_tiffin
+CUS0514,Hinjewadi,2026-09-01,weekly
+CUS0515,Baner,2026-09-02,daily_tiffin
+CUS0516,Hadapsar,2026-06-23,weekly
+CUS0517,Baner,2026-07-07,weekly
+CUS0518,Hadapsar,2026-05-08,weekly
+CUS0519,Kothrud,2026-06-03,on_demand
+CUS0520,Viman Nagar,2026-10-24,daily_tiffin
+CUS0521,Viman Nagar,2026-06-02,daily_tiffin
+CUS0522,Baner,2026-09-12,daily_tiffin
+CUS0523,Baner,2026-06-24,weekly
+CUS0524,Hadapsar,2026-08-16,weekly
+CUS0525,Hadapsar,2026-07-30,daily_tiffin
+CUS0526,Hadapsar,2026-09-06,weekly
+CUS0527,Kothrud,2026-08-06,weekly
+CUS0528,Hinjewadi,2026-09-05,weekly
+CUS0529,Hinjewadi,2026-08-14,on_demand
+CUS0530,Baner,2026-05-20,daily_tiffin
+CUS0531,Baner,2026-05-04,on_demand
+CUS0532,Baner,2026-05-25,daily_tiffin
+CUS0533,Kothrud,2026-10-06,weekly
+CUS0534,Kothrud,2026-07-18,on_demand
+CUS0535,Kothrud,2026-09-13,daily_tiffin
+CUS0536,Kothrud,2026-07-14,weekly
+CUS0537,Kothrud,2026-09-13,weekly
+CUS0538,Hadapsar,2026-05-22,weekly
+CUS0539,Baner,2026-06-03,on_demand
+CUS0540,Kothrud,2026-08-06,weekly
+CUS0541,Baner,2026-07-29,weekly
+CUS0542,Kothrud,2026-06-25,weekly
+CUS0543,Baner,2026-09-25,daily_tiffin
+CUS0544,Hinjewadi,2026-05-03,on_demand
+CUS0545,Hadapsar,2026-07-18,weekly
+CUS0546,Viman Nagar,2026-08-26,on_demand
+CUS0547,Hadapsar,2026-09-12,on_demand
+CUS0548,Viman Nagar,2026-10-06,daily_tiffin
+CUS0549,Hadapsar,2026-07-09,weekly
+CUS0550,Viman Nagar,2026-05-12,daily_tiffin
+CUS0551,Hadapsar,2026-07-20,weekly
+CUS0552,Viman Nagar,2026-05-23,daily_tiffin
+CUS0553,Hinjewadi,2026-07-29,daily_tiffin
+CUS0554,Viman Nagar,2026-08-13,daily_tiffin
+CUS0555,Hinjewadi,2026-07-21,weekly
+CUS0556,Hinjewadi,2026-10-13,daily_tiffin
+CUS0557,Baner,2026-06-17,daily_tiffin
+CUS0558,Hadapsar,2026-07-22,daily_tiffin
+CUS0559,Baner,2026-08-23,on_demand
+CUS0560,Kothrud,2026-07-17,on_demand
+CUS0561,Baner,2026-06-09,weekly
+CUS0562,Hadapsar,2026-10-19,weekly
+CUS0563,Viman Nagar,2026-08-28,daily_tiffin
+CUS0564,Viman Nagar,2026-07-04,daily_tiffin
+CUS0565,Viman Nagar,2026-05-31,daily_tiffin
+CUS0566,Kothrud,2026-08-30,on_demand
+CUS0567,Baner,2026-05-31,weekly
+CUS0568,Hadapsar,2026-10-04,daily_tiffin
+CUS0569,Viman Nagar,2026-05-05,on_demand
+CUS0570,Kothrud,2026-05-06,weekly
+CUS0571,Baner,2026-08-28,on_demand
+CUS0572,Kothrud,2026-09-01,daily_tiffin
+CUS0573,Hinjewadi,2026-07-28,on_demand
+CUS0574,Kothrud,2026-10-24,daily_tiffin
+CUS0575,Hadapsar,2026-08-07,on_demand
+CUS0576,Hinjewadi,2026-06-13,on_demand
+CUS0577,Viman Nagar,2026-10-18,weekly
+CUS0578,Hadapsar,2026-09-04,on_demand
+CUS0579,Hinjewadi,2026-07-27,weekly
+CUS0580,Viman Nagar,2026-08-23,weekly
+CUS0581,Kothrud,2026-06-29,on_demand
+CUS0582,Viman Nagar,2026-09-26,daily_tiffin
+CUS0583,Baner,2026-05-21,weekly
+CUS0584,Baner,2026-08-09,on_demand
+CUS0585,Kothrud,2026-06-29,weekly
+CUS0586,Hadapsar,2026-06-26,daily_tiffin
+CUS0587,Kothrud,2026-07-04,daily_tiffin
+CUS0588,Hinjewadi,2026-08-18,daily_tiffin
+CUS0589,Hadapsar,2026-09-24,on_demand
+CUS0590,Viman Nagar,2026-09-28,weekly
+CUS0591,Kothrud,2026-07-24,on_demand
+CUS0592,Baner,2026-07-13,weekly
+CUS0593,Baner,2026-09-11,on_demand
+CUS0594,Viman Nagar,2026-08-06,on_demand
+CUS0595,Kothrud,2026-09-29,daily_tiffin
+CUS0596,Hadapsar,2026-06-04,daily_tiffin
+CUS0597,Hadapsar,2026-08-23,weekly
+CUS0598,Viman Nagar,2026-08-02,on_demand
+CUS0599,Kothrud,2026-05-31,daily_tiffin
+CUS0600,Kothrud,2026-09-17,on_demand
+CUS0601,Kothrud,2026-07-18,weekly
+CUS0602,Hadapsar,2026-09-27,daily_tiffin
+CUS0603,Hinjewadi,2026-05-24,daily_tiffin
+CUS0604,Kothrud,2026-05-28,daily_tiffin
+CUS0605,Hinjewadi,2026-07-18,weekly
+CUS0606,Kothrud,2026-07-21,daily_tiffin
+CUS0607,Viman Nagar,2026-06-01,daily_tiffin
+CUS0608,Baner,2026-05-25,on_demand
+CUS0609,Hinjewadi,2026-08-08,weekly
+CUS0610,Hinjewadi,2026-08-31,on_demand
+CUS0611,Viman Nagar,2026-09-13,weekly
+CUS0612,Baner,2026-10-06,daily_tiffin
+CUS0613,Hinjewadi,2026-09-18,daily_tiffin
+CUS0614,Viman Nagar,2026-10-02,weekly
+CUS0615,Hinjewadi,2026-10-06,on_demand
+CUS0616,Viman Nagar,2026-07-02,on_demand
+CUS0617,Kothrud,2026-05-09,daily_tiffin
+CUS0618,Kothrud,2026-10-02,weekly
+CUS0619,Baner,2026-08-23,daily_tiffin
+CUS0620,Kothrud,2026-06-12,weekly
+CUS0621,Hinjewadi,2026-10-03,on_demand
+CUS0622,Viman Nagar,2026-06-17,weekly
+CUS0623,Baner,2026-05-20,on_demand
+CUS0624,Hinjewadi,2026-05-24,weekly
+CUS0625,Hadapsar,2026-08-23,daily_tiffin
+CUS0626,Baner,2026-05-18,daily_tiffin
+CUS0627,Hinjewadi,2026-10-14,daily_tiffin
+CUS0628,Hadapsar,2026-05-23,daily_tiffin
+CUS0629,Baner,2026-08-26,on_demand
+CUS0630,Kothrud,2026-07-31,on_demand
+CUS0631,Kothrud,2026-10-16,daily_tiffin
+CUS0632,Kothrud,2026-09-12,daily_tiffin
+CUS0633,Hinjewadi,2026-09-21,on_demand
+CUS0634,Kothrud,2026-06-23,daily_tiffin
+CUS0635,Hinjewadi,2026-06-03,weekly
+CUS0636,Baner,2026-07-03,daily_tiffin
+CUS0637,Hadapsar,2026-08-05,daily_tiffin
+CUS0638,Hadapsar,2026-07-20,daily_tiffin
+CUS0639,Hinjewadi,2026-06-19,on_demand
+CUS0640,Hadapsar,2026-09-04,on_demand
+CUS0641,Baner,2026-10-29,daily_tiffin
+CUS0642,Kothrud,2026-05-06,daily_tiffin
+CUS0643,Viman Nagar,2026-05-12,daily_tiffin
+CUS0644,Hinjewadi,2026-06-02,weekly
+CUS0645,Kothrud,2026-10-15,weekly
+CUS0646,Hinjewadi,2026-05-08,on_demand
+CUS0647,Viman Nagar,2026-10-07,weekly
+CUS0648,Kothrud,2026-08-28,on_demand
+CUS0649,Kothrud,2026-06-30,daily_tiffin
+CUS0650,Kothrud,2026-10-28,daily_tiffin
+CUS0651,Kothrud,2026-06-03,weekly
+CUS0652,Viman Nagar,2026-10-28,daily_tiffin
+CUS0653,Hadapsar,2026-06-16,on_demand
+CUS0654,Hadapsar,2026-07-17,weekly
+CUS0655,Hinjewadi,2026-05-07,weekly
+CUS0656,Hinjewadi,2026-07-05,daily_tiffin
+CUS0657,Hinjewadi,2026-08-15,on_demand
+CUS0658,Hinjewadi,2026-08-01,weekly
+CUS0659,Kothrud,2026-06-13,daily_tiffin
+CUS0660,Viman Nagar,2026-06-03,on_demand
+CUS0661,Hadapsar,2026-05-19,weekly
+CUS0662,Kothrud,2026-07-03,weekly
+CUS0663,Hadapsar,2026-05-18,on_demand
+CUS0664,Kothrud,2026-07-27,on_demand
+CUS0665,Viman Nagar,2026-05-15,daily_tiffin
+CUS0666,Viman Nagar,2026-06-21,on_demand
+CUS0667,Baner,2026-10-30,weekly
+CUS0668,Baner,2026-06-11,weekly
+CUS0669,Hadapsar,2026-05-12,daily_tiffin
+CUS0670,Hinjewadi,2026-08-04,weekly
+CUS0671,Baner,2026-06-15,on_demand
+CUS0672,Hinjewadi,2026-05-26,on_demand
+CUS0673,Baner,2026-09-13,weekly
+CUS0674,Baner,2026-08-13,weekly
+CUS0675,Baner,2026-09-09,on_demand
+CUS0676,Viman Nagar,2026-09-28,weekly
+CUS0677,Hinjewadi,2026-09-09,on_demand
+CUS0678,Viman Nagar,2026-06-19,weekly
+CUS0679,Hadapsar,2026-07-20,weekly
+CUS0680,Baner,2026-08-29,on_demand
+CUS0681,Hinjewadi,2026-06-04,daily_tiffin
+CUS0682,Baner,2026-09-18,on_demand
+CUS0683,Hinjewadi,2026-06-07,on_demand
+CUS0684,Hinjewadi,2026-10-31,daily_tiffin
+CUS0685,Kothrud,2026-10-22,on_demand
+CUS0686,Kothrud,2026-09-07,weekly
+CUS0687,Kothrud,2026-09-27,on_demand
+CUS0688,Baner,2026-08-19,on_demand
+CUS0689,Hadapsar,2026-05-05,weekly
+CUS0690,Hadapsar,2026-07-12,weekly
+CUS0691,Hadapsar,2026-05-03,weekly
+CUS0692,Viman Nagar,2026-10-29,daily_tiffin
+CUS0693,Hinjewadi,2026-08-10,daily_tiffin
+CUS0694,Hadapsar,2026-05-07,on_demand
+CUS0695,Hadapsar,2026-05-09,weekly
+CUS0696,Hadapsar,2026-06-10,daily_tiffin
+CUS0697,Baner,2026-05-08,weekly
+CUS0698,Viman Nagar,2026-08-28,daily_tiffin
+CUS0699,Baner,2026-05-10,weekly
+CUS0700,Hinjewadi,2026-09-23,weekly
+CUS0701,Hinjewadi,2026-09-08,weekly
+CUS0702,Viman Nagar,2026-10-13,daily_tiffin
+CUS0703,Kothrud,2026-10-24,weekly
+CUS0704,Hinjewadi,2026-08-07,daily_tiffin
+CUS0705,Kothrud,2026-08-05,on_demand
+CUS0706,Hadapsar,2026-05-05,on_demand
+CUS0707,Kothrud,2026-10-16,daily_tiffin
+CUS0708,Viman Nagar,2026-08-02,on_demand
+CUS0709,Baner,2026-07-14,daily_tiffin
+CUS0710,Baner,2026-10-17,weekly
+CUS0711,Kothrud,2026-09-16,on_demand
+CUS0712,Baner,2026-09-29,on_demand
+CUS0713,Viman Nagar,2026-07-18,on_demand
+CUS0714,Kothrud,2026-09-11,on_demand
+CUS0715,Kothrud,2026-07-14,daily_tiffin
+CUS0716,Baner,2026-07-22,on_demand
+CUS0717,Kothrud,2026-06-20,on_demand
+CUS0718,Hinjewadi,2026-06-27,on_demand
+CUS0719,Baner,2026-07-13,weekly
+CUS0720,Hadapsar,2026-10-25,weekly
+CUS0721,Kothrud,2026-07-19,daily_tiffin
+CUS0722,Viman Nagar,2026-10-04,weekly
+CUS0723,Kothrud,2026-09-21,on_demand
+CUS0724,Kothrud,2026-05-07,weekly
+CUS0725,Hadapsar,2026-07-25,daily_tiffin
+CUS0726,Kothrud,2026-07-18,weekly
+CUS0727,Baner,2026-10-31,daily_tiffin
+CUS0728,Hadapsar,2026-07-22,on_demand
+CUS0729,Baner,2026-08-26,daily_tiffin
+CUS0730,Kothrud,2026-06-13,weekly
+CUS0731,Hadapsar,2026-08-20,daily_tiffin
+CUS0732,Kothrud,2026-09-27,daily_tiffin
+CUS0733,Kothrud,2026-08-27,weekly
+CUS0734,Hadapsar,2026-05-10,daily_tiffin
+CUS0735,Baner,2026-05-27,daily_tiffin
+CUS0736,Viman Nagar,2026-07-25,weekly
+CUS0737,Hinjewadi,2026-05-31,daily_tiffin
+CUS0738,Kothrud,2026-09-13,daily_tiffin
+CUS0739,Kothrud,2026-05-10,daily_tiffin
+CUS0740,Hinjewadi,2026-08-07,daily_tiffin
+CUS0741,Kothrud,2026-07-24,weekly
+CUS0742,Hadapsar,2026-10-19,on_demand
+CUS0743,Kothrud,2026-06-05,on_demand
+CUS0744,Hadapsar,2026-10-25,on_demand
+CUS0745,Hadapsar,2026-09-01,on_demand
+CUS0746,Hadapsar,2026-10-31,daily_tiffin
+CUS0747,Viman Nagar,2026-05-26,daily_tiffin
+CUS0748,Hadapsar,2026-10-12,on_demand
+CUS0749,Hadapsar,2026-05-01,daily_tiffin
+CUS0750,Baner,2026-08-25,on_demand
+CUS0751,Baner,2026-09-02,daily_tiffin
+CUS0752,Kothrud,2026-05-14,daily_tiffin
+CUS0753,Baner,2026-05-24,on_demand
+CUS0754,Hinjewadi,2026-08-10,daily_tiffin
+CUS0755,Viman Nagar,2026-07-06,weekly
+CUS0756,Viman Nagar,2026-10-06,daily_tiffin
+CUS0757,Hadapsar,2026-07-15,daily_tiffin
+CUS0758,Hadapsar,2026-10-31,daily_tiffin
+CUS0759,Hadapsar,2026-08-20,weekly
+CUS0760,Baner,2026-07-30,daily_tiffin
+CUS0761,Hinjewadi,2026-08-01,daily_tiffin
+CUS0762,Hinjewadi,2026-07-15,daily_tiffin
+CUS0763,Viman Nagar,2026-05-31,on_demand
+CUS0764,Baner,2026-07-20,daily_tiffin
+CUS0765,Baner,2026-08-27,on_demand
+CUS0766,Baner,2026-10-06,weekly
+CUS0767,Hinjewadi,2026-09-30,on_demand
+CUS0768,Kothrud,2026-07-24,daily_tiffin
+CUS0769,Kothrud,2026-07-12,daily_tiffin
+CUS0770,Hadapsar,2026-10-25,weekly
+CUS0771,Hinjewadi,2026-08-22,on_demand
+CUS0772,Viman Nagar,2026-10-15,weekly
+CUS0773,Hinjewadi,2026-08-22,daily_tiffin
+CUS0774,Hinjewadi,2026-09-19,on_demand
+CUS0775,Baner,2026-10-09,on_demand
+CUS0776,Hinjewadi,2026-07-13,on_demand
+CUS0777,Baner,2026-08-31,daily_tiffin
+CUS0778,Hadapsar,2026-10-16,daily_tiffin
+CUS0779,Hadapsar,2026-10-04,daily_tiffin
+CUS0780,Viman Nagar,2026-07-13,weekly
+CUS0781,Viman Nagar,2026-08-26,daily_tiffin
+CUS0782,Hinjewadi,2026-06-21,daily_tiffin
+CUS0783,Hadapsar,2026-10-15,on_demand
+CUS0784,Hadapsar,2026-09-18,weekly
+CUS0785,Hinjewadi,2026-09-29,daily_tiffin
+CUS0786,Viman Nagar,2026-06-30,on_demand
+CUS0787,Hadapsar,2026-07-21,on_demand
+CUS0788,Hinjewadi,2026-09-12,on_demand
+CUS0789,Baner,2026-08-04,daily_tiffin
+CUS0790,Hinjewadi,2026-09-12,daily_tiffin
+CUS0791,Hadapsar,2026-06-26,daily_tiffin
+CUS0792,Hadapsar,2026-10-13,daily_tiffin
+CUS0793,Hadapsar,2026-08-05,on_demand
+CUS0794,Viman Nagar,2026-05-26,weekly
+CUS0795,Viman Nagar,2026-06-02,daily_tiffin
+CUS0796,Hinjewadi,2026-08-04,daily_tiffin
+CUS0797,Hadapsar,2026-09-28,on_demand
+CUS0798,Hadapsar,2026-08-08,daily_tiffin
+CUS0799,Hadapsar,2026-10-28,on_demand
+CUS0800,Viman Nagar,2026-08-05,on_demand
+CUS0801,Kothrud,2026-10-24,daily_tiffin
+CUS0802,Hinjewadi,2026-07-17,on_demand
+CUS0803,Kothrud,2026-08-23,weekly
+CUS0804,Hadapsar,2026-07-02,daily_tiffin
+CUS0805,Hadapsar,2026-08-14,on_demand
+CUS0806,Kothrud,2026-07-02,on_demand
+CUS0807,Hadapsar,2026-06-13,on_demand
+CUS0808,Hadapsar,2026-05-18,on_demand
+CUS0809,Hinjewadi,2026-07-28,daily_tiffin
+CUS0810,Hinjewadi,2026-06-20,daily_tiffin
+CUS0811,Viman Nagar,2026-10-07,daily_tiffin
+CUS0812,Hinjewadi,2026-08-24,daily_tiffin
+CUS0813,Kothrud,2026-07-16,daily_tiffin
+CUS0814,Hinjewadi,2026-08-30,on_demand
+CUS0815,Kothrud,2026-08-13,daily_tiffin
+CUS0816,Baner,2026-07-19,on_demand
+CUS0817,Viman Nagar,2026-08-26,weekly
+CUS0818,Viman Nagar,2026-10-06,weekly
+CUS0819,Kothrud,2026-06-26,weekly
+CUS0820,Kothrud,2026-10-02,on_demand
+CUS0821,Kothrud,2026-06-07,daily_tiffin
+CUS0822,Viman Nagar,2026-10-26,daily_tiffin
+CUS0823,Baner,2026-06-07,on_demand
+CUS0824,Baner,2026-08-14,daily_tiffin
+CUS0825,Viman Nagar,2026-07-05,daily_tiffin
+CUS0826,Baner,2026-10-29,on_demand
+CUS0827,Hinjewadi,2026-10-04,on_demand
+CUS0828,Hadapsar,2026-10-10,daily_tiffin
+CUS0829,Kothrud,2026-06-06,daily_tiffin
+CUS0830,Baner,2026-09-06,weekly
+CUS0831,Kothrud,2026-05-20,daily_tiffin
+CUS0832,Viman Nagar,2026-09-15,weekly
+CUS0833,Kothrud,2026-09-30,daily_tiffin
+CUS0834,Viman Nagar,2026-09-27,weekly
+CUS0835,Viman Nagar,2026-10-24,on_demand
+CUS0836,Hadapsar,2026-05-24,daily_tiffin
+CUS0837,Baner,2026-07-23,weekly
+CUS0838,Viman Nagar,2026-09-01,on_demand
+CUS0839,Hinjewadi,2026-06-29,daily_tiffin
+CUS0840,Viman Nagar,2026-08-08,weekly
+CUS0841,Hinjewadi,2026-06-13,weekly
+CUS0842,Hinjewadi,2026-08-27,weekly
+CUS0843,Baner,2026-07-22,weekly
+CUS0844,Viman Nagar,2026-08-16,on_demand
+CUS0845,Hinjewadi,2026-09-09,on_demand
+CUS0846,Hinjewadi,2026-10-07,weekly
+CUS0847,Kothrud,2026-07-19,weekly
+CUS0848,Kothrud,2026-06-19,on_demand
+CUS0849,Viman Nagar,2026-08-22,weekly
+CUS0850,Viman Nagar,2026-05-14,daily_tiffin
+CUS0851,Hinjewadi,2026-08-20,on_demand
+CUS0852,Kothrud,2026-09-04,daily_tiffin
+CUS0853,Kothrud,2026-06-07,weekly
+CUS0854,Viman Nagar,2026-09-23,daily_tiffin
+CUS0855,Hinjewadi,2026-08-25,weekly
+CUS0856,Hinjewadi,2026-07-09,daily_tiffin
+CUS0857,Hinjewadi,2026-08-07,daily_tiffin
+CUS0858,Viman Nagar,2026-08-30,on_demand
+CUS0859,Viman Nagar,2026-08-18,daily_tiffin
+CUS0860,Kothrud,2026-08-11,weekly
+CUS0861,Baner,2026-05-02,weekly
+CUS0862,Viman Nagar,2026-07-21,weekly
+CUS0863,Hadapsar,2026-05-29,weekly
+CUS0864,Hinjewadi,2026-09-20,on_demand
+CUS0865,Baner,2026-10-10,weekly
+CUS0866,Hinjewadi,2026-07-04,weekly
+CUS0867,Hadapsar,2026-07-04,on_demand
+CUS0868,Baner,2026-10-07,on_demand
+CUS0869,Viman Nagar,2026-06-10,on_demand
+CUS0870,Baner,2026-08-03,on_demand
+CUS0871,Viman Nagar,2026-05-05,on_demand
+CUS0872,Baner,2026-07-02,daily_tiffin
+CUS0873,Hadapsar,2026-07-26,on_demand
+CUS0874,Kothrud,2026-09-08,daily_tiffin
+CUS0875,Hadapsar,2026-10-14,daily_tiffin
+CUS0876,Baner,2026-09-19,weekly
+CUS0877,Hinjewadi,2026-07-30,on_demand
+CUS0878,Viman Nagar,2026-07-26,weekly
+CUS0879,Kothrud,2026-09-03,weekly
+CUS0880,Viman Nagar,2026-05-27,on_demand
+CUS0881,Viman Nagar,2026-10-06,on_demand
+CUS0882,Viman Nagar,2026-07-02,daily_tiffin
+CUS0883,Kothrud,2026-07-07,daily_tiffin
+CUS0884,Hinjewadi,2026-09-25,on_demand
+CUS0885,Kothrud,2026-05-24,weekly
+CUS0886,Hadapsar,2026-05-14,weekly
+CUS0887,Hinjewadi,2026-08-21,weekly
+CUS0888,Baner,2026-10-01,daily_tiffin
+CUS0889,Hinjewadi,2026-06-27,on_demand
+CUS0890,Viman Nagar,2026-07-08,on_demand
+CUS0891,Kothrud,2026-10-07,daily_tiffin
+CUS0892,Hinjewadi,2026-05-09,weekly
+CUS0893,Viman Nagar,2026-07-25,weekly
+CUS0894,Baner,2026-10-14,on_demand
+CUS0895,Kothrud,2026-08-20,weekly
+CUS0896,Hadapsar,2026-09-03,daily_tiffin
+CUS0897,Hadapsar,2026-09-06,weekly
+CUS0898,Viman Nagar,2026-08-07,daily_tiffin
+CUS0899,Kothrud,2026-09-10,on_demand
+CUS0900,Hadapsar,2026-08-24,on_demand

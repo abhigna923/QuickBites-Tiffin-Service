@@ -1,0 +1,36 @@
+QUICKBITES TASK 1 — ANALYSIS INSIGHTS
+
+DATA SCOPE AND INTERPRETATION
+Sales transaction date range: 2024-07-07 to 2026-06-28.
+Weekly observations: 104.
+Average weekly orders: 9.62.
+Peak weekly orders: 22 in week ending 2025-08-10.
+Forecast target: weekly unique transaction count (orders).
+The supplied data contains retail categories; it does not establish that these are tiffin menu items.
+
+DEMAND FORECASTING
+Model selected using pre-holdout rolling validation: Seasonal naive (lag 52).
+Final 12-week holdout MAPE: 25.17%.
+MAE: 1.92 orders; RMSE: 2.96 orders; WAPE: 22.77%.
+Acceptance target: weekly MAPE below 20%.
+Result: TARGET NOT MET. Report the result transparently; do not substitute aggregate MAPE or tune on the holdout.
+
+FOUR-WEEK FORECAST
+Week_Ending  Forecast_Orders                   Model
+ 2026-07-05               12 Seasonal naive (lag 52)
+ 2026-07-12               14 Seasonal naive (lag 52)
+ 2026-07-19                6 Seasonal naive (lag 52)
+ 2026-07-26               12 Seasonal naive (lag 52)
+
+CUSTOMER VALUE SEGMENTATION
+Three tiers are based on historical Total_Revenue in da_customer_profiles.csv.
+This is a historical revenue proxy, not a predictive future lifetime value model.
+    LTV_Tier  Customer_Count  Average_Historical_Revenue  Total_Historical_Revenue  Average_Orders
+  High Value              67                42021.567164                   2815445       11.686567
+   Low Value              67                 8625.880597                    577934       11.000000
+Medium Value              66                24230.939394                   1599242       11.924242
+
+DATA LIMITATIONS
+The sales file spans the observed dates above, which may not equal the six-month period in the brief.
+The provided sales schema has Return_Flag but no explicit cancellation-reason field.
+The supplied product/category data should be reconciled with the QuickBites tiffin-service brief before making menu-specific claims.

@@ -1,0 +1,11 @@
+Model,Validation MAPE
+Seasonal blend 0.5,29.256588319088323
+Seasonal blend 0.75,30.770728114478114
+Seasonal blend 0.25,31.330411486661486
+Seasonal adjusted 100%,34.21391397953897
+Seasonal adjusted 75%,34.686624862406106
+Seasonal adjusted 50%,35.882715374902865
+12-week average,36.7560487352154
+Seasonal adjusted 25%,37.07880588739964
+8-week average,37.10793835793836
+Seasonal naive,38.2748963998964

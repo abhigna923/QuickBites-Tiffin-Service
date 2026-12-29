@@ -1,0 +1,10 @@
+Model,Selection_period,Weekly_MAPE_Pct,MAE,RMSE,WAPE_Pct,Zero_Actual_Weeks,N_Weeks
+Mean 8,"rolling origins, training only",40.5362,3.1823,4.2279,33.0628,0,48
+SES 0.2,"rolling origins, training only",40.7129,3.2356,4.2507,33.6171,0,48
+Mean 4,"rolling origins, training only",40.7691,3.25,4.3265,33.7662,0,48
+Median 8,"rolling origins, training only",40.9841,3.3125,4.289,34.4156,0,48
+Weighted last 4,"rolling origins, training only",41.3867,3.35,4.4906,34.8052,0,48
+Mean 12,"rolling origins, training only",41.9694,3.3194,4.2804,34.4877,0,48
+SES 0.5,"rolling origins, training only",42.2108,3.433,4.5849,35.6676,0,48
+Same week 4w ago,"rolling origins, training only",46.4265,4.0417,5.0785,41.9913,0,48
+Last week,"rolling origins, training only",54.1901,4.5,5.7987,46.7532,0,48

@@ -1,0 +1,2 @@
+Cancellation reasons: NOT AVAILABLE. No cancellation reason field is supplied. Return_Flag records returns, not cancellations. No root-cause chart is defensible.
+Return_Flag value counts: {'0': 903, '1': 97}

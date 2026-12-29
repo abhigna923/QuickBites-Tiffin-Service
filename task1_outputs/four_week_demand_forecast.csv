@@ -1,0 +1,5 @@
+Week_Ending,Forecast_Orders,Model
+2026-07-05,12,Seasonal naive (lag 52)
+2026-07-12,14,Seasonal naive (lag 52)
+2026-07-19,6,Seasonal naive (lag 52)
+2026-07-26,12,Seasonal naive (lag 52)

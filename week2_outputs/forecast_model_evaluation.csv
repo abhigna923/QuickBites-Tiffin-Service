@@ -1,0 +1,4 @@
+Model,MAPE (%)
+Exponential Smoothing,39.83919043450201
+Naive,42.118398901293645
+Moving Average,46.08129264132554
